@@ -11,7 +11,22 @@ To demonstrate the mechanics of **bind shells** and **reverse shells** across Wi
 * **Windows Host (Windows 10):** `10.0.2.4`
 * **Tools Used:** Ncat (Nmap), Netcat (`nc`), Python 3 (`socket`, `subprocess`, `os`)
 
----
+**Prerequisites**
+
+Make sure that both your VMs such as Kali Linux and Windows 10 VM can see or communicate with each other, make sure that the network adapter of both VMs are set to NAT Network.
+
+## Why use NAT Network?
+
+Setting both virtual machines to **NAT Network** places them on the same isolated private subnet while still allowing outbound internet access for updates and tool installations. This blocks unsolicited inbound traffic from your external host network, ensuring all shell sessions and testing remain safely contained inside the lab environment.
+
+## Make sure netcat (nc.exe) are installed in both Kali and Windows 10.
+Last thing is to make sure to install/download netcat which is nc.exe, if you haven't yet heres the netcat file that you can use and go inside this repository.
+[diegocr/netcat on GitHub](https://github.com)
+
+<img width="1245" height="105" alt="image" src="https://github.com/user-attachments/assets/b268cfc9-5368-401b-8ba7-1230b2cbbda0" />
+
+
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Lab Walkthrough
 
